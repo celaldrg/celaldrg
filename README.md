@@ -56,7 +56,7 @@ and real example output in its README.
 
 ## The Instruments at a Glance
 
-<p align="center"><sub>All 35 tools in four sectors. Each strip opens its plate below.</sub></p>
+<p align="center"><sub>All 36 tools in four sectors. Each strip opens its plate below.</sub></p>
 
 <p align="center"><a href="#ii-the-switchboard"><img src="assets/sector-01.svg" width="100%" alt="Sector 01: MCP, what an agent is wired to. 10 tools: mcpaudit, mcpdiff, mcptax, toolrank, schemafit, mcpprobe, mcpblint, mcpsnap, mcpshake, turkiye-mcp. Opens Plate II, The Switchboard." /></a></p>
 
@@ -70,9 +70,9 @@ and real example output in its README.
 
 <p align="center"><sub>Agents now write a real share of the code. These tools read git history to measure it:<br/>who wrote today’s lines, how fast agent code gets rewritten, and how agents’ pull requests fare.</sub></p>
 
-<p align="center"><a href="#v-the-tool-roll"><img src="assets/sector-04.svg" width="100%" alt="Sector 04: Everyday CLIs. 13 tools: shush, undoguard, flakehound, dumpveil, testsift, envguard, lockdiff, certpeek, todoage, csvglance, turkcekit, realdeps, settingstack. Opens Plate V, The Tool Roll." /></a></p>
+<p align="center"><a href="#v-the-tool-roll"><img src="assets/sector-04.svg" width="100%" alt="Sector 04: Everyday CLIs. 14 tools: shush, undoguard, flakehound, dumpveil, testsift, envguard, lockdiff, certpeek, todoage, csvglance, turkcekit, realdeps, settingstack, tailnames. Opens Plate V, The Tool Roll." /></a></p>
 
-<p align="center"><sub>Not every instrument is for agents. Small, single-purpose CLIs for the everyday parts of the job:<br/>an undo button for agents, flaky tests, PII in database dumps, test selection, hallucinated packages, editor settings, secrets, env files, lockfiles, certificates, old TODOs, CSVs and Turkish text.</sub></p>
+<p align="center"><sub>Not every instrument is for agents. Small, single-purpose CLIs for the everyday parts of the job:<br/>an undo button for agents, flaky tests, PII in database dumps, test selection, hallucinated packages, editor settings, tailnet DNS, secrets, env files, lockfiles, certificates, old TODOs, CSVs and Turkish text.</sub></p>
 
 ## II. The Switchboard
 
@@ -178,6 +178,7 @@ and real example output in its README.
 | **[testsift](https://github.com/celaldrg/testsift)**: Run only the tests a change can affect: builds an import graph for Python, JS/TS, Go, Rust and Java/Kotlin, adds naming, fixture and git co-change signals, and prints the tests to run with the exact chain that selected each one. `backtest` measures recall on your own commits. Zero-dependency Python CLI, MIT. | Python |
 | **[realdeps](https://github.com/celaldrg/realdeps)**: Catch AI-hallucinated, slopsquatted and brand-new packages before they install: checks manifests, READMEs, agent skills and CI scripts against npm, PyPI, crates.io, the Go proxy and RubyGems (does it exist, is it a lookalike of a top package, is it days old, a malware placeholder or an install-script risk), and blocks bad `npm`/`pip`/`npx`/`uvx` installs as a Claude Code or Gemini CLI hook. SARIF, GitHub Action. Single Go binary. | Go |
 | **[settingstack](https://github.com/celaldrg/settingstack)**: One layered settings stack for VS Code, Cursor, Windsurf and VSCodium: base, per-OS, per-editor, per-machine and git-ignored local layers with `$extends`, conditions and variables, rendered into every editor's settings.json, keybindings and extensions. Detects edits made in the Settings UI and absorbs them back into a layer with comments preserved. Workspace mode for shared + personal `.vscode` settings. Zero-dependency Node.js CLI. | JavaScript |
+| **[tailnames](https://github.com/celaldrg/tailnames)**: Custom DNS records, wildcards and CNAMEs for a Tailscale or Headscale tailnet: a from-scratch authoritative DNS server that turns tailnet devices into names under your own domain (`$PEERS {name}` → `nas.home.arpa`), with RFC 1035 zone files, RFC 4592 wildcards, CNAMEs into MagicDNS names, tag round-robin, PTR, hot reload and split-DNS setup. Answers the 1,300+ thumbs-up asks in tailscale/tailscale#1543 and #4221. Zero-dependency Go binary. | Go |
 | **[envguard](https://github.com/celaldrg/envguard)**: Catch .env mistakes before they ship: missing keys vs .env.example, broken quotes, duplicates, and real secrets committed to example files. Zero-dependency Python CLI + pre-commit hook. | Python |
 | **[lockdiff](https://github.com/celaldrg/lockdiff)**: Readable diffs for lockfiles: what was upgraded, downgraded, added or removed, with major bumps first. npm, pnpm, yarn, Cargo, Go, Poetry, uv, Pipenv, Composer, Bundler. Text, Markdown for PRs, JSON. Zero dependencies. | TypeScript |
 | **[certpeek](https://github.com/celaldrg/certpeek)**: Check TLS certificates from the command line: expiry, hostname, trust chain and TLS version for one host or hundreds, with JSON output and exit codes for cron/CI. Single Go binary, stdlib only. | Go |
