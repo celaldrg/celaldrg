@@ -54,9 +54,25 @@ and real example output in its README.
 
 <p align="center"><sub><i>The instruments, in motion:</i> mcpaudit · hooklint · ctxlint · agentprs · turkiye-mcp · mcptax · aiblame · subagentlint</sub></p>
 
+## Flagship: Formpull
+
+<p align="center">
+  <a href="https://github.com/celaldrg/formpull">
+    <img src="https://raw.githubusercontent.com/celaldrg/formpull/main/assets/banner.webp" width="100%" alt="Formpull — Open-Source Push/Pull 3D Modeler" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/celaldrg/formpull"><b>Formpull</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://celaldrg.github.io/formpull/">Try the live browser demo</a>
+</p>
+
+**[Formpull](https://github.com/celaldrg/formpull)** is a fast, open-source SketchUp-style push/pull 3D modeler powered by a pure Rust B-Rep kernel. Draw planar faces, push or pull them into solids, cut real through-openings, import native SketchUp (`.skp`) files, and export STL, OBJ, glTF and DXF. It runs in the browser with no install ([live demo](https://celaldrg.github.io/formpull/)) and as a desktop app on Linux, macOS and Windows.
+
 ## The Instruments at a Glance
 
-<p align="center"><sub>All 37 tools in four sectors. Each strip opens its plate below.</sub></p>
+<p align="center"><sub>All 38 tools: the Formpull flagship above, plus 37 in four sectors. Each strip opens its plate below.</sub></p>
 
 <p align="center"><a href="#ii-the-switchboard"><img src="assets/sector-01.svg" width="100%" alt="Sector 01: MCP, what an agent is wired to. 10 tools: mcpaudit, mcpdiff, mcptax, toolrank, schemafit, mcpprobe, mcpblint, mcpsnap, mcpshake, turkiye-mcp. Opens Plate II, The Switchboard." /></a></p>
 
